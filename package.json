@@ -1,0 +1,21 @@
+{
+  "name": "ai-driven-private-cybersecurity-platform-design-guide",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+"scripts": {
+  "start": "node server.js"
+}  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hadielswear001/silver-barnacle.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/hadielswear001/silver-barnacle/issues"
+  },
+  "homepage": "https://github.com/hadielswear001/silver-barnacle#readme"
+}
